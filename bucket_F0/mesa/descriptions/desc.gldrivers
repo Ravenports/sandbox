@@ -1,0 +1,59 @@
+This subpackage contains the mesa OpenGL graphic drivers.
+
+AMD GPUs:
+* R300
+* R600
+* Radeonsi
+
+ARM:
+* Qualcomm Adreno
+* Qualcomm Snapdragon
+* Broadcom VideoCore IV
+
+Intel GPUs:
+* Iris (Intel Core 8th gen or later)
+* Crocus (Intel Core 4th to 7th gen)
+* i915 (Intel Core 3rd gen)
+
+OpenGL graphic drivers for virtual machines:
+* VMWare driver
+* VirtIO graphics driver
+
+Drivers for embedded System-on-Chip platforms:
+* Apple Silicon - Apple M1/M2/M3 series GPUs
+* ARM Armada - Marvell Armada SoCs
+* Exynos - Samsung Exynos mobile APs
+* i.MX - NXP i.MX 6/7/8 series (imx-dcss, imx-drm, imx-lcdif)
+* Ingenic JZ47xx - Ingenic XBurst CPUs
+* Kirin - HiSilicon Kirin mobile SoCs
+* Komeda - MediaTek Komeda GPU display units
+* MCDE - ST-Ericsson Mobile Display Controller Engine
+* Mediatek - Mediatek mobile APs
+* Meson - Amlogic Meson S905, GXL, etc.
+* MXSFB - NXP i.MX23/28 framebuffer
+* PL111 - ARM PL111 CRT LCD Controller
+* R-Car - Renesas R-Car H2/M3/H3
+* RZ/G2L - Renesas RZ/G2L ultra-low-power MPs
+* Rockchip - Rockchip RK3xxx series
+* STM - STMicroelectronics STM32 MCUs/MPUs (sti_drm, stm_drm)
+* Sun4I - Allwinner A10/A20/Hx series
+* ZynqMP - Xilinx Zynq UltraScale+ MPSoC
+
+Various small display controllers / specialty panels:
+* GM12U320 - Generalplus GM12U320 projector controller
+* hx8357d - HannStar hx8357d display controller
+* ili9163, ili9225, ili9341, ili9486 - ILI9xxx series display controllers
+* mi0283qt - MI0283QT display module
+* panel-mipi-dbi - MIPI DBI interface panels
+* repaper_dri.so - Repaper e-paper display driver
+* ssd130x - SSD130x OLED displays
+* st7586, st7735r - ST display controllers
+
+Other:
+* DisplayLink USB video adapter support
+* Open-Source drivers for nvidia GPUs (nouveau)
+* Software rasterizer drivers (softpipe-based), providing OpenGL rendering
+when no GPU acceleration is available.
+* The Zink driver, providing OpenGL rendering on top of Vulkan. This
+allows OpenGL applications to run on systems with Vulkan support but no
+native OpenGL driver.
